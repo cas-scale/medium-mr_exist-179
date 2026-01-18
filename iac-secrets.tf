@@ -8,7 +8,7 @@ resource "aws_lambda_function" "analysis_lambda" {
   environment {
     variables = {
       access_key = "AKIAUEVERSZE2TC2BZHB"
-      secret_key = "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"
+      secret_key = "2KWiipGrAIT+hzrPfvIFYAXpontkdh/4TX0gqepq"
     }
   }
 }
